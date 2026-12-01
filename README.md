@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:004D98,50:A50044,100:EDBB00&text=Halo%2C%20saya%20Lino&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=Visca%20el%20Bar%C3%A7a%20%E2%9A%BD%20%E2%80%A2%20Ilmu%20Komputer%20%E2%80%A2%20Web%20Developer&descSize=16&descAlignY=60" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:004D98,50:A50044,100:EDBB00&text=Halo%2C%20saya%20Lino&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=Visca%20el%20Bar%C3%A7a%20%E2%9A%BD%20%E2%80%A2%20Ilmu%20Komputer%20Undana%20%E2%80%A2%20Web%20Developer&descSize=16&descAlignY=60" alt="header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=3500&pause=800&color=EDBB00&center=true&vCenter=true&width=640&lines=Mahasiswa+Ilmu+Komputer+%F0%9F%8E%93;Web+Developer+%E2%80%A2+Builder+Sistem+Gereja;Ngoding+dengan+semangat+blaugrana+%F0%9F%94%B5%F0%9F%94%B4" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=3500&pause=800&color=EDBB00&center=true&vCenter=true&width=640&lines=Mahasiswa+Ilmu+Komputer+Undana+%F0%9F%8E%93;Web+Developer+%E2%80%A2+Builder+Sistem+Gereja;Ngoding+dengan+semangat+blaugrana+%F0%9F%94%B5%F0%9F%94%B4" alt="Typing SVG" />
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=marselinobrand&label=Profile%20Views&color=A50044&style=for-the-badge" alt="profile views" />
@@ -14,11 +14,12 @@
 
 ### 🔵🔴 Tentang Saya
 
-Saya **Lino**, mahasiswa **Ilmu Komputer** yang suka membangun aplikasi web yang benar-benar dipakai orang, terutama untuk kebutuhan gereja dan komunitas di sekitar saya.
+Saya **Lino**, mahasiswa **Ilmu Komputer** di **Universitas Nusa Cendana (Kupang)**. Saya suka membangun aplikasi web yang benar-benar dipakai orang, terutama untuk kebutuhan gereja dan komunitas di sekitar saya.
 
-- 🔭 Sedang mengerjakan **[Sistem Slide Liturgi](https://github.com/marselinobrand/sistem-slide-liturgi)**, web untuk tim multimedia gereja membuat slide ibadah tiap minggu (unduh PPTX & tayang langsung di browser)
-- ⛪ Membangun **SIM Data Jemaat**, sistem informasi manajemen data jemaat berbasis web (Node.js + Express + PostgreSQL), bahan Kerja Praktek saya
+- ⛪ Membangun **SIM Data Jemaat** untuk GMIT Galed Batubao. Sistemnya sudah online dan dipakai pengurus gereja, sekaligus jadi bahan Laporan Kerja Praktek saya
+- 🎬 **[Sistem Slide Liturgi](https://github.com/marselinobrand/sistem-slide-liturgi)**, web untuk tim multimedia gereja membuat slide ibadah mingguan. Pengembangannya sedang dijeda supaya saya fokus ke kuliah, dan kodenya tetap tersimpan di GitHub
 - 🌱 Sedang belajar **Machine Learning & NLP**, khususnya klasifikasi sentimen dengan IndoBERT dan XLM-RoBERTa
+- 💼 Menyusun proposal **PKM-K TraceBack**, layanan ketertelusuran berbasis QR Code untuk UMKM pangan lokal di Kupang
 - 🎨 Suka bereksperimen dengan UI **dark sci-fi**: animasi halus, efek HUD, dan font futuristik
 - ⚽ Penggemar sepak bola, **Visca el Barça!**
 - 💬 Tanya saya soal **HTML/CSS/JS, Express, PostgreSQL**
@@ -29,7 +30,7 @@ Saya **Lino**, mahasiswa **Ilmu Komputer** yang suka membangun aplikasi web yang
 ### 🛠️ Starting XI (Tech Stack)
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,nodejs,express,postgres,python,java,git,github,vscode&theme=dark" alt="tech stack" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,nodejs,express,postgres,python,git,github,vscode&theme=dark" alt="tech stack" />
 </p>
 
 ---
@@ -42,12 +43,12 @@ Saya **Lino**, mahasiswa **Ilmu Komputer** yang suka membangun aplikasi web yang
   </a>
 </p>
 
-| Proyek | Deskripsi | Stack |
-|---|---|---|
-| 🎬 Sistem Slide Liturgi | Pembuat slide liturgi ibadah, Bank Lagu, ekspor PPTX & mode tayang | Node.js, Express, PostgreSQL |
-| ⛪ SIM Data Jemaat | Data jemaat, keluarga, rayon, dashboard statistik, laporan PDF, impor/ekspor Excel | Node.js, Express, PostgreSQL, Bootstrap 5 |
-| 🌸 Sistem Pemesanan Dekorasi | Sistem pemesanan untuk usaha dekorasi | HTML, CSS, JS |
-| 🦾 Proyek Web Interaktif | Trivia quiz, Arc Reactor HUD, Hero ID card generator | Vanilla HTML/CSS/JS |
+| Proyek | Deskripsi | Stack | Status |
+|---|---|---|---|
+| ⛪ SIM Data Jemaat | Data jemaat, keluarga, rayon, dashboard statistik, laporan PDF, impor/ekspor Excel | Node.js, Express, PostgreSQL, Bootstrap 5 | ✅ Online & dipakai gereja |
+| 🎬 Sistem Slide Liturgi | Pembuat slide liturgi ibadah, Bank Lagu, ekspor PPTX & mode tayang | Node.js, Express, PostgreSQL | ⏸️ Dijeda |
+| 🌸 Sistem Pemesanan Dekorasi | Sistem pemesanan untuk usaha dekorasi | HTML, CSS, JS | 🧪 Prototipe |
+| 🦾 Proyek Web Interaktif | Trivia quiz, Arc Reactor HUD, Hero ID card generator | Vanilla HTML/CSS/JS | ✅ Selesai |
 
 ---
 
