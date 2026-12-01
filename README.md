@@ -55,8 +55,12 @@ Saya **Lino**, mahasiswa **Ilmu Komputer** di **Universitas Nusa Cendana (Kupang
 ### 📊 Statistik Pertandingan (GitHub)
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=marselinobrand&show_icons=true&count_private=true&bg_color=30,004D98,A50044&title_color=EDBB00&text_color=FFFFFF&icon_color=EDBB00&border_color=EDBB00" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marselinobrand&layout=compact&bg_color=30,004D98,A50044&title_color=EDBB00&text_color=FFFFFF&border_color=EDBB00" alt="Top languages" />
+  <a href="https://github.com/marselinobrand?tab=repositories">
+    <img src="https://img.shields.io/github/followers/marselinobrand?style=for-the-badge&logo=github&logoColor=EDBB00&label=Followers&labelColor=004D98&color=A50044" alt="Followers" />
+  </a>
+  <a href="https://github.com/marselinobrand?tab=repositories">
+    <img src="https://img.shields.io/badge/Visca_el_Bar%C3%A7a-Forca_Barca-EDBB00?style=for-the-badge&labelColor=004D98" alt="Forca Barca" />
+  </a>
 </p>
 
 <p align="center">
