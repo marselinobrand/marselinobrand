@@ -38,9 +38,7 @@ Saya **Lino**, mahasiswa **Ilmu Komputer** di **Universitas Nusa Cendana (Kupang
 ### 🏆 Proyek Unggulan
 
 <p align="left">
-  <a href="https://github.com/marselinobrand/sistem-slide-liturgi">
-    <img src="https://img.shields.io/badge/Sistem_Slide_Liturgi-Private_Repo-A50044?style=for-the-badge&logo=github&logoColor=EDBB00&labelColor=004D98" alt="Sistem Slide Liturgi" />
-  </a>
+  <img src="https://img.shields.io/badge/SIM_Data_Jemaat-GMIT_Galed_Batubao-A50044?style=for-the-badge&logo=postgresql&logoColor=EDBB00&labelColor=004D98" alt="SIM Data Jemaat" />
 </p>
 
 | Proyek | Deskripsi | Stack | Status |
