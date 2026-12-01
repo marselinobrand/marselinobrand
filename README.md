@@ -1,122 +1,76 @@
-<img src="https://capsule-render.vercel.app/api?type=slice&height=200&color=0:0B1F17,60:10B981,100:A3E635&text=Lino&fontColor=FFFFFF&fontSize=64&fontAlignY=45&desc=Ilmu%20Komputer%20Undana%20%C2%B7%20Web%20Developer%20%C2%B7%20Kupang&descColor=FFFFFF&descSize=16&descAlignY=68" width="100%" alt="header" />
+<div align="center">
 
-<h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=900&color=10B981&center=true&vCenter=true&width=620&lines=Membangun+sistem+web+yang+benar-benar+dipakai;Untuk+gereja%2C+kampus%2C+dan+UMKM;Selalu+belajar%2C+satu+commit+setiap+kali" alt="Typing SVG" />
-</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:004D98,50:A50044,100:EDBB00&text=Halo%2C%20saya%20Lino&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=Visca%20el%20Bar%C3%A7a%20%E2%9A%BD%20%E2%80%A2%20Ilmu%20Komputer%20Undana%20%E2%80%A2%20Web%20Developer&descSize=16&descAlignY=60" alt="header" />
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Universitas-Nusa_Cendana-10B981?style=flat-square&labelColor=0B1F17" alt="Undana" />
-  <img src="https://img.shields.io/badge/Prodi-Ilmu_Komputer-14B8A6?style=flat-square&labelColor=0B1F17" alt="Prodi" />
-  <img src="https://img.shields.io/badge/Lokasi-Kupang-A3E635?style=flat-square&labelColor=0B1F17" alt="Lokasi" />
-  <a href="https://github.com/marselinobrand">
-    <img src="https://img.shields.io/github/followers/marselinobrand?style=flat-square&logo=github&label=Followers&labelColor=0B1F17&color=10B981" alt="Followers" />
-  </a>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=3500&pause=800&color=EDBB00&center=true&vCenter=true&width=640&lines=Mahasiswa+Ilmu+Komputer+Undana+%F0%9F%8E%93;Web+Developer+%E2%80%A2+Builder+Sistem+Gereja;Ngoding+dengan+semangat+blaugrana+%F0%9F%94%B5%F0%9F%94%B4" alt="Typing SVG" />
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=marselinobrand&label=Profile%20Views&color=A50044&style=for-the-badge" alt="profile views" />
 </p>
 
-<br />
+</div>
 
-## 🌿 Sekilas tentang saya
+---
+
+### 🔵🔴 Tentang Saya
 
 Saya **Lino**, mahasiswa **Ilmu Komputer** di **Universitas Nusa Cendana (Kupang)**. Saya suka membangun aplikasi web yang benar-benar dipakai orang, terutama untuk kebutuhan gereja dan komunitas di sekitar saya.
 
-```text
-lino/
-├── kampus/     Ilmu Komputer, Universitas Nusa Cendana
-├── fokus/      sistem web untuk gereja & komunitas
-├── belajar/    Machine Learning & NLP
-├── hobi/       UI dark sci-fi, animasi halus, efek HUD
-└── ngoding/    HTML · CSS · JS · Node.js · Express · PostgreSQL
-```
+- ⛪ Membangun **SIM Data Jemaat** untuk GMIT Galed Batubao. Sistemnya sudah online dan dipakai pengurus gereja, sekaligus jadi bahan Laporan Kerja Praktek saya
+- 🎬 **[Sistem Slide Liturgi](https://github.com/marselinobrand/sistem-slide-liturgi)**, web untuk tim multimedia gereja membuat slide ibadah mingguan. Pengembangannya sedang dijeda supaya saya fokus ke kuliah, dan kodenya tetap tersimpan di GitHub
+- 🌱 Sedang belajar **Machine Learning & NLP**, khususnya klasifikasi sentimen dengan IndoBERT dan XLM-RoBERTa
+- 💼 Menyusun proposal **PKM-K TraceBack**, layanan ketertelusuran berbasis QR Code untuk UMKM pangan lokal di Kupang
+- 🎨 Suka bereksperimen dengan UI **dark sci-fi**: animasi halus, efek HUD, dan font futuristik
+- ⚽ Penggemar sepak bola, **Visca el Barça!**
+- 💬 Tanya saya soal **HTML/CSS/JS, Express, PostgreSQL**
+- ⚡ Fun fact: saya pernah membuat simulator HUD Arc Reactor dan generator kartu ID hero holografik, hanya dengan vanilla JS
 
-<br />
+---
 
-## 📋 Papan kerja
+### 🛠️ Starting XI (Tech Stack)
 
-<table>
-  <tr>
-    <th width="34%">🌱 Sedang jalan</th>
-    <th width="33%">⏸️ Dijeda</th>
-    <th width="33%">✅ Selesai</th>
-  </tr>
-  <tr valign="top">
-    <td>
-      <b>SIM Data Jemaat</b><br />
-      <sub>Online & dipakai gereja, jadi bahan Laporan KP</sub>
-      <br /><br />
-      <b>Machine Learning & NLP</b><br />
-      <sub>Klasifikasi sentimen: IndoBERT vs XLM-RoBERTa</sub>
-      <br /><br />
-      <b>PKM-K TraceBack</b><br />
-      <sub>Tahap proposal: ketertelusuran QR untuk UMKM pangan</sub>
-    </td>
-    <td>
-      <a href="https://github.com/marselinobrand/sistem-slide-liturgi"><b>Sistem Slide Liturgi</b></a><br />
-      <sub>Dijeda supaya saya fokus ke kuliah. Kodenya tetap tersimpan di GitHub</sub>
-    </td>
-    <td>
-      <b>Proyek Web Interaktif</b><br />
-      <sub>Trivia quiz, Arc Reactor HUD, Hero ID card</sub>
-      <br /><br />
-      <b>Pemesanan Dekorasi</b><br />
-      <sub>Versi prototipe HTML, CSS, JS</sub>
-    </td>
-  </tr>
-</table>
-
-<br />
-
-## 🌳 Proyek pilihan
-
-<details open>
-<summary><b>⛪ SIM Data Jemaat — GMIT Galed Batubao</b></summary>
-<br />
-
-Sistem informasi untuk administrasi internal pengurus gereja: data jemaat, keluarga, dan rayon, dashboard statistik, laporan cetak/PDF, serta impor dan ekspor Excel. Akses dibedakan per peran (Admin, Pendeta, Majelis).
-
-`Node.js` · `Express` · `PostgreSQL` · `Bootstrap 5` · `JavaScript`
-
-</details>
-
-<details>
-<summary><b>🎬 Sistem Slide Liturgi</b></summary>
-<br />
-
-Web untuk tim multimedia gereja membuat slide liturgi ibadah tiap minggu, dengan Bank Lagu, unduh PPTX, dan mode tayang langsung di browser. Status: dijeda.
-
-`Node.js` · `Express` · `PostgreSQL`
-
-</details>
-
-<details>
-<summary><b>🦾 Proyek Web Interaktif</b></summary>
-<br />
-
-Kumpulan proyek vanilla JS bertema dark sci-fi: trivia quiz, simulator HUD Arc Reactor, dan generator kartu ID hero holografik.
-
-`HTML` · `CSS` · `JavaScript`
-
-</details>
-
-<br />
-
-## 🧰 Tools yang saya pakai
-
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,nodejs,express,postgres,python,git,github,vscode&theme=dark" alt="tech stack" />
 </p>
 
-<br />
+---
 
-## 📈 Aktivitas
+### 🏆 Proyek Unggulan
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=marselinobrand&background=0B1F17&border=10B981&ring=A3E635&fire=FACC15&currStreakNum=A3E635&sideNums=FFFFFF&currStreakLabel=14B8A6&sideLabels=14B8A6&dates=FFFFFF" alt="GitHub streak" />
+<p align="left">
+  <img src="https://img.shields.io/badge/SIM_Data_Jemaat-GMIT_Galed_Batubao-A50044?style=for-the-badge&logo=postgresql&logoColor=EDBB00&labelColor=004D98" alt="SIM Data Jemaat" />
 </p>
 
-<br />
+| Proyek | Deskripsi | Stack | Status |
+|---|---|---|---|
+| ⛪ SIM Data Jemaat | Data jemaat, keluarga, rayon, dashboard statistik, laporan PDF, impor/ekspor Excel | Node.js, Express, PostgreSQL, Bootstrap 5 | ✅ Online & dipakai gereja |
+| 🎬 Sistem Slide Liturgi | Pembuat slide liturgi ibadah, Bank Lagu, ekspor PPTX & mode tayang | Node.js, Express, PostgreSQL | ⏸️ Dijeda |
+| 🌸 Sistem Pemesanan Dekorasi | Sistem pemesanan untuk usaha dekorasi | HTML, CSS, JS | 🧪 Prototipe |
+| 🦾 Proyek Web Interaktif | Trivia quiz, Arc Reactor HUD, Hero ID card generator | Vanilla HTML/CSS/JS | ✅ Selesai |
+
+---
+
+### 📊 Statistik Pertandingan (GitHub)
 
 <p align="center">
-  <i>Kode yang baik adalah kode yang bisa dipahami orang berikutnya.</i>
+  <a href="https://github.com/marselinobrand?tab=repositories">
+    <img src="https://img.shields.io/github/followers/marselinobrand?style=for-the-badge&logo=github&logoColor=EDBB00&label=Followers&labelColor=004D98&color=A50044" alt="Followers" />
+  </a>
+  <a href="https://github.com/marselinobrand?tab=repositories">
+    <img src="https://img.shields.io/badge/Visca_el_Bar%C3%A7a-Forca_Barca-EDBB00?style=for-the-badge&labelColor=004D98" alt="Forca Barca" />
+  </a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=60&color=0:A3E635,60:10B981,100:0B1F17&section=footer" width="100%" alt="footer" />
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=marselinobrand&background=30,004D98,A50044&border=EDBB00&ring=EDBB00&fire=EDBB00&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=EDBB00&sideLabels=EDBB00&dates=FFFFFF" alt="GitHub streak" />
+</p>
+
+---
+
+<div align="center">
+
+<i>"Kode yang baik seperti tiki-taka: sederhana, rapi, dan saling terhubung."</i>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:EDBB00,50:A50044,100:004D98&section=footer" alt="footer" />
+
+</div>
